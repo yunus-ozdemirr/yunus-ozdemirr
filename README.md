@@ -4,6 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=Led+SignBridge+%40+Huawei+T%C3%BCrkiye+R%26D;Event-driven+backends+with+Bun+%26+.NET;Turning+AI+models+into+real+products" alt="Typing SVG" />
 
+<a href="https://yunus-ozdemirr.github.io/portfolyo/"><img src="https://img.shields.io/badge/Portfolio-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/yunus-%C3%B6zdemir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:oyunus155@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/yunus-ozdemirr?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
@@ -141,7 +142,7 @@ const yunus = {
 
 Open to opportunities in **Backend Engineering · Applied AI · Real-Time Systems**
 
-**[oyunus155@gmail.com](mailto:oyunus155@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/yunus-%C3%B6zdemir)**
+**[Portfolio](https://yunus-ozdemirr.github.io/portfolyo/)** &nbsp;·&nbsp; **[oyunus155@gmail.com](mailto:oyunus155@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/yunus-%C3%B6zdemir)**
 
 </div>
 

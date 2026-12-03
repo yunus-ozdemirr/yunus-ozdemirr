@@ -1,267 +1,136 @@
 <div align="center">
 
-# Hi, I'm Yunus Özdemir 👋
+# Yunus Özdemir
 
-### Software Engineering Student | Backend & Applied AI Developer
+**Backend & Applied AI Developer** · Software Engineering @ Bandırma Onyedi Eylül University
 
-**Backend Systems • Applied AI • Real-Time Architectures • Cross-Platform Development**
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=Backend+systems+that+scale;Applied+AI+for+real-world+problems;Real-time+%26+cross-platform+products" alt="Typing SVG" />
 
-<br />
-
-<a href="https://linkedin.com/in/yunus-özdemir">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:oyunus155@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<a href="https://www.linkedin.com/in/yunus-%C3%B6zdemir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:oyunus155@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/yunus-ozdemirr?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
 
 </div>
 
----
+<br />
 
-## 👨‍💻 About Me
+## About
 
-I'm a **Software Engineering student at Bandırma Onyedi Eylül University**
-with a **3.31 / 4.00 GPA**, focused on building backend systems, applied AI
-solutions, real-time applications and cross-platform products.
+I build **backend systems, applied AI pipelines and real-time apps** — from the model to the API to the screen.
 
-I recently completed my **ICT Talent Internship at Huawei Türkiye R&D Center – MSDC**,
-where I led a **3-person intern team** developing **SignBridge**, an AI-powered
-Turkish Sign Language communication system designed for healthcare scenarios.
-
-As **Team Lead & AI Developer**, I worked on the AI pipeline end-to-end,
-including data preprocessing, sequence modelling, model evaluation,
-generalisation experiments and safety mechanisms.
-
-I'm also a **Software Team Member & Project Coordinator Assistant at HSD Bandırma**,
-where I contribute to software projects, architecture discussions and team coordination.
-
-🎯 Currently focused on growing in **Backend Engineering & Applied AI**.
-
----
-
-## 🛠️ Technical Stack
-
-### Backend
-
-<p>
-<img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-</p>
-
-### AI & Machine Learning
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Computer_Vision-4285F4?style=flat-square&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/GRU-Sequence_Models-blueviolet?style=flat-square" />
-<img src="https://img.shields.io/badge/LLM-Integration-orange?style=flat-square" />
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-</p>
-
-### Database & Infrastructure
-
-<p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-</p>
-
-### Mobile & Frontend
-
-<p>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
-</p>
-
----
-
-# 🚀 Featured Projects
-
-## 🤟 SignBridge — AI-Powered Sign Language Communication for Healthcare
-
-**Team Lead & AI Developer — Huawei Türkiye R&D Center**
-
-A privacy-first application designed to help deaf patients communicate
-with healthcare professionals using Turkish Sign Language.
-
-**Tech:** Python • MediaPipe • Bidirectional GRU • Computer Vision • FastAPI • Next.js
-
-- Led a **3-person development team** during the Huawei ICT Talent Internship.
-- Designed and developed the AI recognition pipeline end-to-end.
-- Camera video remains on-device while extracted landmark coordinates are processed.
-- Expanded the recognition vocabulary from **20 to 34 sign classes**.
-- Improved AUTSL-20 test accuracy from **85.2% to 92.1%**.
-- Designed safety mechanisms including quality checks, confidence thresholds,
-  vocabulary restrictions and patient confirmation.
-- Conducted generalisation and ablation experiments for unseen signers.
-
----
-
-## 🤖 Arkus AI — AI-Powered E-Commerce Management Platform
-
-<a href="https://arkus.tr">🌐 Live</a> •
-<a href="https://github.com/yunus-ozdemirr/arkus-aii">💻 Source Code</a>
-
-**Full-Stack Developer — BTK Academy × Google × Girişimcilik Vakfı Hackathon**
-
-A platform combining marketplace management and applied AI tools in a single dashboard.
-
-**Tech:** React • TypeScript • FastAPI • Python • PostgreSQL • Gemini API • Docker • Google Cloud
-
-- Unified marketplace operations for **Trendyol, Hepsiburada, Amazon TR and N11**.
-- Built AI-powered customer review and competitor analysis features.
-- Developed automated response generation and product optimisation tools.
-- Added sourcing, financial-health and supplier recommendation features.
-- Built AI-agent workflows using Gemini.
-- Deployed services with **Google Cloud Run + Cloud SQL**.
-- Added automated CI/CD workflows using GitHub Actions.
-
----
-
-## 🎮 Quiz Strike / HSD Arena — Real-Time Gamification Platform
-
-<a href="https://quizstrike.com.tr">🌐 Live</a> •
-<a href="https://github.com/yunus-ozdemirr/hsdarena-backend">⚙️ Backend</a> •
-<a href="https://github.com/yunus-ozdemirr/frontend">🎨 Frontend</a>
-
-**Backend & Full-Stack Developer**
-
-A real-time quiz platform built for interactive events and team competitions.
-
-**Tech:** NestJS • TypeScript • PostgreSQL • Redis • Prisma • Socket.IO • React
-
-- Built REST APIs and real-time WebSocket communication.
-- Implemented live game sessions, scoreboards and configurable quiz flows.
-- Developed a real-time **Team Mode** for group competition.
-- Added JWT authentication and role-based access control.
-- Integrated Redis for session and real-time state management.
-- Added rate limiting, Swagger documentation and Docker support.
-
----
-
-## 🚨 DİREN — Offline Disaster Communication Network
-
-**Co-Founder & Developer — 2nd Place, Code4Future Ideathon**
-
-A disaster communication concept designed to operate without cellular
-or internet infrastructure.
-
-**Tech:** Bluetooth Mesh • IoT • Multi-Hop Networking • Mobile
-
-- Designed a multi-hop communication architecture for disaster scenarios.
-- Developed the concept around low-power relay hardware integrated into buildings.
-- Won **2nd Place** at the Code4Future Ideathon.
-- Filed a **national patent application** and completed a technical review process.
-
----
-
-<details>
-
-<summary><b>📦 More Projects</b></summary>
+- 🧠 **Huawei Türkiye R&D (MSDC)** — ICT Talent intern, led a 3-person team building **SignBridge**
+- 🤝 **HSD Bandırma** — Core Team · Software Team Member & Project Coordinator Assistant
+- 🎓 Software Engineering student · GPA **3.31 / 4.00**
+- 🎯 Focused on **Backend Engineering & Applied AI** · open to internships and collaborations
 
 <br />
 
-### 🌐 Banova — Full-Stack Technology Company Platform
+## Tech Stack
 
-<a href="https://github.com/yunus-ozdemirr/banova-web">Source Code</a>
+<table>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cs,dotnet,ts,nodejs,nestjs,bun,fastapi&perline=10" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td><b>AI / ML</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,tensorflow&perline=10" alt="AI" /> &nbsp; MediaPipe · GRU · Computer Vision · Gemini API · LLM integration</td>
+  </tr>
+  <tr>
+    <td><b>Data & DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,redis,supabase,firebase,prisma,docker,githubactions,gcp&perline=10" alt="Data" /></td>
+  </tr>
+  <tr>
+    <td><b>Mobile & Web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs&perline=10" alt="Mobile" /></td>
+  </tr>
+</table>
 
-**Tech:** Next.js 16 • React 19 • PostgreSQL • Prisma • Docker
+<br />
 
-Full-stack corporate platform with an admin panel, content management,
-JWT authentication, project management and CI/CD pipeline.
+## Featured Projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤟 SignBridge</h3>
+      <sub>Team Lead & AI Developer · Huawei Türkiye R&D</sub>
+      <p>Privacy-first Turkish Sign Language communication for healthcare. Video stays on-device; only landmarks are processed.</p>
+      <ul>
+        <li>Accuracy <b>85.2% → 92.1%</b> (AUTSL-20)</li>
+        <li>Vocabulary <b>20 → 34</b> sign classes</li>
+        <li>Confidence thresholds & patient confirmation</li>
+      </ul>
+      <sub><code>Python</code> <code>MediaPipe</code> <code>Bi-GRU</code> <code>FastAPI</code> <code>Next.js</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Arkus AI</h3>
+      <sub>Full-Stack Developer · BTK Academy × Google Hackathon</sub>
+      <p>AI-powered e-commerce dashboard for Trendyol, Hepsiburada, Amazon TR and N11.</p>
+      <ul>
+        <li>Review & competitor analysis, auto-replies</li>
+        <li>Gemini-based agent workflows</li>
+        <li>Cloud Run + Cloud SQL, CI/CD</li>
+      </ul>
+      <sub><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Gemini</code> <code>GCP</code></sub>
+      <p><a href="https://arkus.tr">Live</a> · <a href="https://github.com/yunus-ozdemirr/arkus-aii">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎮 Quiz Strike / HSD Arena</h3>
+      <sub>Backend & Full-Stack Developer</sub>
+      <p>Real-time quiz platform for events, with live scoreboards and team mode.</p>
+      <ul>
+        <li>WebSocket game sessions</li>
+        <li>JWT auth + role-based access</li>
+        <li>Redis state, rate limiting, Swagger</li>
+      </ul>
+      <sub><code>NestJS</code> <code>Redis</code> <code>Prisma</code> <code>Socket.IO</code> <code>React</code></sub>
+      <p><a href="https://quizstrike.com.tr">Live</a> · <a href="https://github.com/yunus-ozdemirr/hsdarena-backend">Backend</a> · <a href="https://github.com/yunus-ozdemirr/frontend">Frontend</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚨 DİREN</h3>
+      <sub>Co-Founder & Developer · 🥈 Code4Future Ideathon</sub>
+      <p>Offline disaster communication network that works without cellular or internet.</p>
+      <ul>
+        <li>Multi-hop Bluetooth mesh architecture</li>
+        <li>Low-power relays built into buildings</li>
+        <li>National patent application filed</li>
+      </ul>
+      <sub><code>Bluetooth Mesh</code> <code>IoT</code> <code>Mobile</code></sub>
+    </td>
+  </tr>
+</table>
 
-### 💰 Ortak Kasa — Shared Expense & Budget Management
+<details>
+<summary><b>More projects</b></summary>
+<br />
 
-<a href="https://github.com/yunus-ozdemirr/hesap-kitap">Source Code</a>
-
-**Tech:** React • Supabase • PostgreSQL • GitHub Actions
-
-Shared financial tracking application for student groups and small teams,
-with role-based permissions, document storage, audit logs and reporting.
-
----
-
-### 📱 HSD Mobile
-
-**Tech:** C# • .NET Web API • Entity Framework • JWT • Flutter • Firebase
-
-Nationwide community-management ecosystem featuring event management,
-member operations, secure authentication and mobile notifications.
-
----
-
-### 🎓 Successtic
-
-<a href="https://github.com/Successtic0/api">Source Code</a>
-
-**Tech:** TypeScript • Bun • ElysiaJS • DrizzleORM • Supabase
-
-REST API for a mentorship platform connecting university students
-with prospective students seeking academic guidance.
-
----
-
-### ♈ Horoscope Mobile App
-
-<a href="https://github.com/yunus-ozdemirr/mobil-donem-sonu">Source Code</a>
-
-**Tech:** React Native • Expo • SQLite • REST API • Docker
-
-Cross-platform horoscope application with persistent local storage,
-API integration, favourites and offline caching.
+| Project | What it is | Stack |
+|---|---|---|
+| [Banova](https://github.com/yunus-ozdemirr/banova-web) | Corporate platform with admin panel & CMS | Next.js · PostgreSQL · Prisma · Docker |
+| [Ortak Kasa](https://github.com/yunus-ozdemirr/hesap-kitap) | Shared expense & budget tracking for teams | React · Supabase · GitHub Actions |
+| HSD Mobile | Nationwide community management app | .NET Web API · EF · Flutter · Firebase |
+| [Successtic](https://github.com/Successtic0/api) | Mentorship platform REST API | Bun · ElysiaJS · Drizzle · Supabase |
+| [Horoscope App](https://github.com/yunus-ozdemirr/mobil-donem-sonu) | Cross-platform app with offline caching | React Native · Expo · SQLite |
 
 </details>
 
----
+<br />
 
-## 🏆 Highlights
+## Highlights
 
-- 🥈 **2nd Place — Code4Future Ideathon**
-- 📄 **National Patent Application — DİREN**
-- 🧠 **ICT Talent Internship — Huawei Türkiye R&D Center**
-- 🤖 **BTK Academy × Google × Girişimcilik Vakfı Hackathon**
-- 🌍 Open-source and production-oriented software development experience
+🥈 2nd Place — Code4Future Ideathon &nbsp;·&nbsp; 📄 National patent application (DİREN) &nbsp;·&nbsp; 🧠 Huawei ICT Talent Internship &nbsp;·&nbsp; 🤖 BTK Academy × Google Hackathon
 
----
-
-## 📊 GitHub Analytics
+<br />
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yunus-ozdemirr&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="180" />
+### Let's connect
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yunus-ozdemirr&layout=compact&theme=github_dark&hide_border=true&hide=html,css" height="180" />
+Open to opportunities in **Backend Engineering · Applied AI · Real-Time Systems**
 
-</div>
-
----
-
-<div align="center">
-
-### 📫 Let's Connect
-
-I'm interested in opportunities involving  
-**Backend Engineering • Applied AI • Real-Time Systems**
-
-<a href="mailto:oyunus155@gmail.com">
-  <img src="https://img.shields.io/badge/Email-oyunus155%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-</a>
+📧 **[oyunus155@gmail.com](mailto:oyunus155@gmail.com)** &nbsp;·&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/yunus-%C3%B6zdemir)**
 
 </div>

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=Leading+SignBridge+%40+Huawei+T%C3%BCrkiye+R%26D;Event-driven+backends+with+Bun+%26+.NET;Turning+AI+models+into+real+products" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=560&lines=Led+SignBridge+%40+Huawei+T%C3%BCrkiye+R%26D;Event-driven+backends+with+Bun+%26+.NET;Turning+AI+models+into+real+products" alt="Typing SVG" />
 
 <a href="https://www.linkedin.com/in/yunus-%C3%B6zdemir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:oyunus155@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -16,7 +16,7 @@
 const yunus = {
   role:       "Software Engineer — Backend, Mobile & Applied AI",
   education:  "B.Sc. Software Engineering @ Bandırma Onyedi Eylül University · GPA 3.31",
-  now:        "ICT Talent Intern @ Huawei Türkiye R&D (MSDC) — leading the SignBridge team",
+  experience: "ICT Talent Intern @ Huawei Türkiye R&D (MSDC) — led the SignBridge team",
   community:  "Software Team & Project Coordinator Assistant @ HSD Bandırma",
   focus:      ["Event-driven backends", "Applied AI", "Real-time systems", "Cross-platform mobile"],
   openTo:     "Backend & applied AI opportunities",
@@ -126,7 +126,7 @@ const yunus = {
 
 ## 🏆 Highlights
 
-🥈 2nd Place — Code4Future Ideathon &nbsp;·&nbsp; 📄 National patent application (DİREN) &nbsp;·&nbsp; 🧠 Huawei ICT Talent Program &nbsp;·&nbsp; 🤖 BTK Academy × Google Hackathon 2026
+🥈 2nd Place — Code4Future Ideathon &nbsp;·&nbsp; 📄 National patent application (DİREN) &nbsp;·&nbsp; 🧠 Huawei ICT Talent Internship (completed) &nbsp;·&nbsp; 🤖 BTK Academy × Google Hackathon 2026
 
 ## ⚡ Fun Facts
 
